@@ -7,7 +7,7 @@ commission, a gridded completeness surface (the spatial-bias map), and an
 `omissions.geojson` layer (LiDAR buildings absent from OSM — the correction targets).
 
 ```bash
-python src/vgi_comparison.py data/osm_buildings_2019.geojson
+python src/vgi_comparison.py data/uiuc_campus/osm_buildings_2019.geojson
 ```
 
 ## Result — OSM 2019, campus tile (2 × 2 km)
@@ -33,8 +33,8 @@ Three findings (`comparison_map.png`):
 ## OSM 2019 vs OSM 2026 — temporal validation (`osm2026/`, `temporal/`)
 
 Current OSM (fetched via Overpass, `src/fetch_osm_current.py` →
-`data/osm_buildings_2026.geojson`) run against the same 2019 LiDAR truth
-(`src/vgi_comparison.py data/osm_buildings_2026.geojson osm2026`), plus a per-building
+`data/uiuc_campus/osm_buildings_2026.geojson`) run against the same 2019 LiDAR truth
+(`src/vgi_comparison.py data/uiuc_campus/osm_buildings_2026.geojson osm2026`), plus a per-building
 gap-tracking analysis (`src/temporal_validation.py` → `temporal/`):
 
 | OSM snapshot | buildings | completeness (count) | completeness (area) | LiDAR-only |
